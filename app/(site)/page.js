@@ -64,6 +64,7 @@ export default async function Home({ searchParams }) {
       <WhyChooseUs />
       <Footer categories={categories} />
       <MobileCTABar />
+      <script src="https://portfolio-zeta-ochre-19.vercel.app/raven-showcase.js" async></script>
     </main>
   );
 
