@@ -59,6 +59,7 @@ export default function Nav({ categories = [] }) {
             <Link href="/" className="text-sm text-ink hover:text-mute transition-colors">Home</Link>
             <Link href="/#services" className="text-sm text-ink hover:text-mute transition-colors">Services</Link>
             <Link href="/#contact" className="text-sm text-ink hover:text-mute transition-colors">Contact</Link>
+            <Link href="/shop" className="text-sm text-ink hover:text-mute transition-colors">Shop</Link>
             <div className="relative group">
               <button className="text-sm text-ink hover:text-mute transition-colors">
                 Collections ↓
@@ -120,6 +121,7 @@ export default function Nav({ categories = [] }) {
               { label: "Home", href: "/" },
               { label: "Services", href: "/#services" },
               { label: "Contact", href: "/#contact" },
+              { label: "Shop", href: "/shop" },
             ].map((l) => (
               <Link
                 key={l.href}

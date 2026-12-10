@@ -88,7 +88,7 @@ export default function CartPage() {
         <div className="flex flex-col items-center text-center py-24">
           <NavCartIcon size={32} />
           <p className="text-shop-mute mb-6 mt-4">Your cart is empty.</p>
-          <Link href="/#collections" className="label border border-shop-text px-6 py-3 rounded-full text-shop-text">
+          <Link href="/shop" className="label border border-shop-text px-6 py-3 rounded-full text-shop-text">
             Browse Collections
           </Link>
         </div>

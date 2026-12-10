@@ -34,14 +34,14 @@ export default function SignupPage() {
     }
 
     setLoading(false);
-    router.push("/?welcome=1");
+    router.push("/shop?welcome=1");
     router.refresh();
   }
 
   return (
     <main className="relative flex-1 min-h-[70vh] flex items-center justify-center px-6 py-24">
       <Link
-        href="/"
+        href="/shop"
         aria-label="Close"
         className="absolute top-6 left-6 w-9 h-9 flex items-center justify-center border border-line rounded-full text-ink"
       >

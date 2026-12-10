@@ -2,7 +2,7 @@
   "name": "Olawood Work Synergy",
   "short_name": "Olawood",
   "description": "Premium furniture, crafted for how you actually live.",
-  "start_url": "/",
+  "start_url": "/shop",
   "scope": "/",
   "display": "standalone",
   "background_color": "#000000",
