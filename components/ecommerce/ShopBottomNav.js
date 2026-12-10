@@ -27,7 +27,7 @@ export default function ShopBottomNav() {
   }, []);
 
   const TABS = [
-    { href: "/", Icon: NavHomeIcon, label: "Home" },
+    { href: "/shop", Icon: NavHomeIcon, label: "Home" },
     { href: "/cart", Icon: NavCartIcon, label: "Cart", badge: cartCount },
     { href: "/account/saved", Icon: NavHeartIcon, label: "Saved" },
     { href: "/account", Icon: NavProfileIcon, label: "Account" },

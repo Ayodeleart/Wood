@@ -44,7 +44,7 @@ export default function CheckoutSuccessPage() {
             <p className="text-sm text-mute mb-8">
               We'll reach out shortly on WhatsApp/call to arrange delivery details.
             </p>
-            <Link href="/" className="label border-b border-ink/30 pb-2 hover:border-ink transition-colors">
+            <Link href="/shop" className="label border-b border-ink/30 pb-2 hover:border-ink transition-colors">
               Back to shop
             </Link>
           </>
@@ -57,7 +57,7 @@ export default function CheckoutSuccessPage() {
               We couldn't confirm this payment. If you were charged, please contact us with reference{" "}
               {reference}.
             </p>
-            <Link href="/" className="label border-b border-ink/30 pb-2 hover:border-ink transition-colors">
+            <Link href="/shop" className="label border-b border-ink/30 pb-2 hover:border-ink transition-colors">
               Back to shop
             </Link>
           </>

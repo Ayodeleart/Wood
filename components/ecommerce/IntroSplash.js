@@ -36,7 +36,7 @@ export default function IntroSplash({ slides = [] }) {
 
   function explore() {
     dismiss();
-    router.push("/");
+    router.push("/shop");
   }
 
   if (!installed || dismissed || slides.length === 0) return null;
